@@ -111,6 +111,3 @@ Quiz Master is a multi-user application designed to facilitate quiz-based learni
 - **Database:** SQLite for storing user data, quizzes, questions, and scores.
 
 ---
-
-## Presentation Video
-Watch the project presentation here: **[MAD-1-22f3002016-QuizMaster.mp4](https://www.youtube.com/watch?v=BNz9401mPs4)**
